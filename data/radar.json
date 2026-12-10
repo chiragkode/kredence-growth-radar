@@ -1,0 +1,1543 @@
+{
+ "meta": {
+  "generated_at": "2026-12-10 11:13 UTC",
+  "as_of": "2026-12-10",
+  "mode": "offline (seed + verified triggers)",
+  "weights": {
+   "sector_fit": 20,
+   "timing": 25,
+   "season": 10,
+   "services": 15,
+   "proof": 10,
+   "access": 10,
+   "budget": 10
+  },
+  "half_life_days": 90,
+  "tiers": [
+   [
+    76,
+    "A"
+   ],
+   [
+    63,
+    "B"
+   ],
+   [
+    0,
+    "C"
+   ]
+  ],
+  "lanes": {
+   "grow": "Grow a client",
+   "entrant": "New to Malaysia",
+   "local": "Malaysian brand on the move"
+  },
+  "sectors": {
+   "fnb_fmcg": "F&B / FMCG",
+   "beauty": "Beauty",
+   "home": "Home living",
+   "retail": "Retail",
+   "fashion": "Fashion & lifestyle",
+   "health": "Health & wellness",
+   "hospitality": "Hospitality",
+   "education": "Education",
+   "auto": "Auto / EV"
+  },
+  "services": {
+   "research": "Market research & audit",
+   "performance": "Performance marketing",
+   "activation": "Brand & experiential activation",
+   "creative": "Creative media",
+   "martech": "Marketing technology"
+  },
+  "win_rate": 0.2
+ },
+ "accounts": [
+  {
+   "id": "yochi",
+   "name": "Yo-Chi",
+   "lane": "entrant",
+   "sector": "fnb_fmcg",
+   "scale_band": 2,
+   "access": 0.6,
+   "services": [
+    "activation",
+    "performance",
+    "creative"
+   ],
+   "proof": "Julie's and Jati: F&B brands Kredence grows on social.",
+   "idea": "A self-serve froyo brand made for social posts. Pitch an opening built around user-made cups at TRX, with creator seeding and a share-to-win mechanic.",
+   "first_move": "Find the Malaysian franchise holder and pitch the opening month.",
+   "news_query": "Yo-Chi Malaysia TRX",
+   "lane_label": "New to Malaysia",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Performance marketing",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.962,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.6,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 24.1,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 6.0,
+    "budget": 4.0
+   },
+   "score": 83.1,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "yochi",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "Opening at The Exchange TRX in December 2026",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "peak": "2026-12-15",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.96
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "ciocco",
+   "name": "Cioccolatitaliani",
+   "lane": "entrant",
+   "sector": "fnb_fmcg",
+   "scale_band": 2,
+   "access": 0.6,
+   "services": [
+    "activation",
+    "performance",
+    "creative"
+   ],
+   "proof": "Kay's Steak & Lobster: content and performance for premium dining.",
+   "idea": "An Italian chocolate cafe opening at Pavilion KL in December. Pitch a CNY and Valentine's gifting run straight after opening.",
+   "first_move": "Reach the local operator with a gifting calendar for February 2027.",
+   "news_query": "Cioccolatitaliani Pavilion Kuala Lumpur",
+   "lane_label": "New to Malaysia",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Performance marketing",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.962,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.6,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 24.1,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 6.0,
+    "budget": 4.0
+   },
+   "score": 83.1,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "ciocco",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "Opening at Pavilion KL in December 2026",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "peak": "2026-12-15",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.96
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "julies",
+   "name": "Julie's Biscuits",
+   "lane": "grow",
+   "sector": "fnb_fmcg",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "activation",
+    "creative",
+    "performance",
+    "research"
+   ],
+   "proof": "Julie's is already a Kredence client: Bronze, Most Effective Use of Video (MARKies 2025) and Bronze, Media Strategy (2024).",
+   "idea": "Turn the one-off Crackers rave into a three-city O2O tour (KL, Penang, Johor Bahru), with performance media that retargets every sampler. Then fold the CNY and Raya double-header into one Q1 plan.",
+   "first_move": "Bring a one-page tour plan with cost per sampler to the next client review.",
+   "news_query": "Julie's Biscuits Malaysia campaign",
+   "lane_label": "Grow a client",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Creative media",
+    "Performance marketing",
+    "Market research & audit"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.586,
+    "season": 1.0,
+    "services": 0.8,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 14.6,
+    "season": 10.0,
+    "services": 12.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 82.6,
+   "tier": "A",
+   "angle": "Already investing in experiences: scale what worked.",
+   "personas": [
+    "Brand Manager you already serve",
+    "Head of Marketing",
+    "Trade / Channel Marketing lead"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "julies",
+     "date": "2026-11-17",
+     "type": "experiential",
+     "title": "Ran 'Crackers rave' at Sunway Square to launch its salty crackers; says a tour depends on response",
+     "source": "https://www.marketing-interactive.com/julies-gives-malaysias-daytime-rave-scene-a-crunchy-twist",
+     "source_name": "Marketing-Interactive",
+     "origin": "verified_seed",
+     "days_old": 23,
+     "points": 0.59
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "tacobell",
+   "name": "Taco Bell Malaysia",
+   "lane": "local",
+   "sector": "fnb_fmcg",
+   "scale_band": 3,
+   "access": 0.8,
+   "services": [
+    "creative",
+    "performance",
+    "activation"
+   ],
+   "proof": "Julie's: Bronze for Media Strategy and for Video.",
+   "idea": "Its creative and media agency was appointed for the 2026 calendar year only, so 2027 is open. Pitch a youth-culture brief with measurable store traffic.",
+   "first_move": "Ask the marketing lead whether 2027 will go to pitch, and send credentials now.",
+   "news_query": "Taco Bell Malaysia",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Creative media",
+    "Performance marketing",
+    "Brand & experiential activation"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.766,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.8,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 19.1,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 8.0,
+    "budget": 6.0
+   },
+   "score": 82.1,
+   "tier": "A",
+   "angle": "The current agency term ends with 2026: get on the list now.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "tacobell",
+     "date": "2026-01-14",
+     "type": "agency_review",
+     "title": "Named a lead creative and media agency for the 2026 calendar year only",
+     "source": "https://www.marketing-interactive.com/taco-bell-malaysia-taps-agency-for-creative-and-media-remit",
+     "source_name": "Marketing-Interactive",
+     "peak": "2026-12-31",
+     "origin": "verified_seed",
+     "days_old": 330,
+     "points": 0.77
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "id": "kkmart",
+   "name": "KK Super Mart",
+   "lane": "local",
+   "sector": "retail",
+   "scale_band": 5,
+   "access": 0.9,
+   "services": [
+    "research",
+    "performance",
+    "creative",
+    "martech"
+   ],
+   "proof": "Khazanah Nasional and Sony: large-account work in the Kredence book.",
+   "idea": "Close to 1,000 stores and preparing a Main Market IPO. Pitch a brand-refresh audit and an app and loyalty growth plan that reads well to new investors.",
+   "first_move": "Offer a market positioning audit as a paid starter project.",
+   "news_query": "KK Mart IPO",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "Retail",
+   "service_labels": [
+    "Market research & audit",
+    "Performance marketing",
+    "Creative media",
+    "Marketing technology"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.748,
+    "season": 0.9,
+    "services": 0.8,
+    "proof": 0.6,
+    "access": 0.9,
+    "budget": 1.0
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 18.7,
+    "season": 9.0,
+    "services": 12.0,
+    "proof": 6.0,
+    "access": 9.0,
+    "budget": 10.0
+   },
+   "score": 81.7,
+   "tier": "A",
+   "angle": "Listed or listing: growth targets are public now.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 800000,
+   "triggers": [
+    {
+     "account": "kkmart",
+     "date": "2026-11-16",
+     "type": "ipo_listing",
+     "title": "Preparing a Main Market IPO of up to 840 million shares; 996 outlets",
+     "source": "https://www.businesstoday.com.my/2026/11/16/kk-mart-eyes-main-market-listing-with-ipo-of-up-to-840-million-shares/",
+     "source_name": "Business Today",
+     "origin": "verified_seed",
+     "days_old": 24,
+     "points": 0.75
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "id": "nikoand",
+   "name": "niko and ...",
+   "lane": "entrant",
+   "sector": "fashion",
+   "scale_band": 3,
+   "access": 0.5,
+   "services": [
+    "activation",
+    "creative",
+    "performance"
+   ],
+   "proof": "Mimpikita and kita&co: lifestyle fashion in Malaysia.",
+   "idea": "Japanese lifestyle store landing at 1 Utama, then Pavilion Bukit Jalil. Pitch a two-store launch that treats the second opening as a sequel.",
+   "first_move": "Find who runs the Malaysian rollout and pitch the second-store launch.",
+   "news_query": "niko and 1 Utama",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Fashion & lifestyle",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Creative media",
+    "Performance marketing"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.962,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.5,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 24.1,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 5.0,
+    "budget": 6.0
+   },
+   "score": 80.1,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "nikoand",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "First store at 1 Utama in December 2026, then Pavilion Bukit Jalil",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "peak": "2026-12-15",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.96
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "id": "musinsa",
+   "name": "Musinsa Standard",
+   "lane": "entrant",
+   "sector": "fashion",
+   "scale_band": 3,
+   "access": 0.5,
+   "services": [
+    "activation",
+    "creative",
+    "performance"
+   ],
+   "proof": "Mimpikita, kita&co, ECCO and Brooks: fashion and footwear brands in the Kredence book.",
+   "idea": "Korea's basics label is coming to KL with no date set. Pitch a pre-launch waitlist and creator styling series so the first store opens to a queue.",
+   "first_move": "Find the Malaysian partner or SEA team and send a pre-launch plan.",
+   "news_query": "Musinsa Standard Malaysia",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Fashion & lifestyle",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Creative media",
+    "Performance marketing"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.926,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.5,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 23.2,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 5.0,
+    "budget": 6.0
+   },
+   "score": 79.2,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "musinsa",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "Listed among brands coming to Kuala Lumpur malls (date not announced)",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.93
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "id": "orientalkopi",
+   "name": "Oriental Kopi",
+   "lane": "local",
+   "sector": "fnb_fmcg",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "performance",
+    "creative",
+    "activation"
+   ],
+   "proof": "Julie's and Jati: Malaysian heritage food brands on social.",
+   "idea": "Four overseas markets now, and 38 cafes at home. Pitch a home-market loyalty push so Malaysian growth keeps pace while management looks abroad.",
+   "first_move": "Pitch a Raya and CNY kopitiam campaign for the 38 Malaysian cafes.",
+   "news_query": "Oriental Kopi",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Performance marketing",
+    "Creative media",
+    "Brand & experiential activation"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.526,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 13.2,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 78.2,
+   "tier": "A",
+   "angle": "Leadership is busy abroad: home-market work can move to a partner.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "orientalkopi",
+     "date": "2026-11-23",
+     "type": "regional_expansion",
+     "title": "Signs Cambodia franchise, its fourth overseas market; 38 cafes in Malaysia",
+     "source": "https://www.malaymail.com/news/money/2026/11/23/oriental-kopi-enters-fourth-overseas-market-with-cambodia-franchise-deal/244480",
+     "source_name": "Malay Mail",
+     "origin": "verified_seed",
+     "days_old": 17,
+     "points": 0.53
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "id": "xus",
+   "name": "Xu's Cuisine",
+   "lane": "entrant",
+   "sector": "fnb_fmcg",
+   "scale_band": 2,
+   "access": 0.6,
+   "services": [
+    "activation",
+    "creative",
+    "research"
+   ],
+   "proof": "Kay's Steak & Lobster: premium dining content in KL.",
+   "idea": "Sichuan fine dining opening at Pavilion KL in January 2027, right before CNY. Pitch reunion-dinner packages and food-critic previews.",
+   "first_move": "Pitch a CNY reunion-dinner campaign before the January opening.",
+   "news_query": "Xu's Cuisine Pavilion",
+   "lane_label": "New to Malaysia",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Creative media",
+    "Market research & audit"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.758,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.6,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 18.9,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 6.0,
+    "budget": 4.0
+   },
+   "score": 77.9,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "xus",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "Opening on Level 3, Pavilion KL in January 2027",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "peak": "2027-01-15",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.76
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "id": "tamburins",
+   "name": "Tamburins",
+   "lane": "entrant",
+   "sector": "beauty",
+   "scale_band": 2,
+   "access": 0.5,
+   "services": [
+    "activation",
+    "creative"
+   ],
+   "proof": "Sa Sa: online plus offline experience for beauty retail.",
+   "idea": "A scent brand known for gallery-like stores. Pitch an art-led opening at Suria KLCC with local artists and fragrance sampling.",
+   "first_move": "Ask the KLCC leasing team who handles the opening, then pitch the experience.",
+   "news_query": "Tamburins Suria KLCC",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Beauty",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.926,
+    "season": 0.9,
+    "services": 0.4,
+    "proof": 1.0,
+    "access": 0.5,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 23.2,
+    "season": 9.0,
+    "services": 6.0,
+    "proof": 10.0,
+    "access": 5.0,
+    "budget": 4.0
+   },
+   "score": 77.2,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "tamburins",
+     "date": "2026-11-30",
+     "type": "market_entry",
+     "title": "Coming to Suria KLCC (date not announced)",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "origin": "verified_seed",
+     "days_old": 10,
+     "points": 0.93
+    }
+   ],
+   "rank": 10
+  },
+  {
+   "id": "pixx",
+   "name": "PIXX",
+   "lane": "entrant",
+   "sector": "beauty",
+   "scale_band": 2,
+   "access": 0.7,
+   "services": [
+    "performance",
+    "creative",
+    "activation"
+   ],
+   "proof": "Sa Sa and Voir: beauty retail growth in Malaysia.",
+   "idea": "Just opened at Pavilion Bukit Jalil. Pitch the first 90 days: footfall ads in a 5 km radius, creator try-ons and a Raya gift-set push.",
+   "first_move": "Visit the store, then send a footfall plan with a two-month test budget.",
+   "news_query": "PIXX Pavilion Bukit Jalil",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Beauty",
+   "service_labels": [
+    "Performance marketing",
+    "Creative media",
+    "Brand & experiential activation"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.729,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.7,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 18.2,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 7.0,
+    "budget": 4.0
+   },
+   "score": 77.2,
+   "tier": "A",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "pixx",
+     "date": "2026-10-30",
+     "type": "market_entry",
+     "title": "Grand opening at Pavilion Bukit Jalil",
+     "source": "https://www.loopme.my/post/16-new-brands-coming-to-malaysian-malls/",
+     "source_name": "LoopMe",
+     "origin": "verified_seed",
+     "days_old": 41,
+     "points": 0.73
+    }
+   ],
+   "rank": 11
+  },
+  {
+   "id": "empire",
+   "name": "Empire Sushi (Empire Premium Food)",
+   "lane": "local",
+   "sector": "fnb_fmcg",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "performance",
+    "creative",
+    "activation",
+    "martech"
+   ],
+   "proof": "Julie's and Kay's Steak & Lobster: F&B performance and content.",
+   "idea": "Newly listed with 56 outlets to open in three years. Pitch a new-outlet launch system: local geo ads, app and loyalty sign-ups, and opening-week content per store.",
+   "first_move": "Read the annual report, then pitch the launch system to the marketing head.",
+   "news_query": "Empire Sushi outlets",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Performance marketing",
+    "Creative media",
+    "Brand & experiential activation",
+    "Marketing technology"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.122,
+    "season": 1.0,
+    "services": 0.8,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 3.0,
+    "season": 10.0,
+    "services": 12.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 71.0,
+   "tier": "B",
+   "angle": "Listed or listing: growth targets are public now.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "empire",
+     "date": "2026-03-25",
+     "type": "ipo_listing",
+     "title": "Main Market IPO raising RM152.6 million, mostly for 56 new outlets over three years",
+     "source": "https://www.thestar.com.my/business/business-news/2026/03/25/main-market-bound-empire-premium-food-aims-to-raise-rm1526mil-from-ipo",
+     "source_name": "The Star",
+     "origin": "verified_seed",
+     "days_old": 260,
+     "points": 0.12
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "id": "luckin",
+   "name": "Luckin Coffee Malaysia",
+   "lane": "entrant",
+   "sector": "fnb_fmcg",
+   "scale_band": 4,
+   "access": 0.7,
+   "services": [
+    "performance",
+    "activation",
+    "creative"
+   ],
+   "proof": "Julie's and Kay's Steak & Lobster: F&B content and performance work with awards behind it.",
+   "idea": "Past 120 outlets and moving into Seremban and Johor Bahru. Pitch a city-by-city opening playbook: local creators, app-download ads and opening-week events.",
+   "first_move": "Approach the franchisee (Global Aroma) with an opening kit priced per new city.",
+   "news_query": "Luckin Coffee Malaysia outlets",
+   "lane_label": "New to Malaysia",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.266,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.7,
+    "budget": 0.8
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 6.7,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 7.0,
+    "budget": 8.0
+   },
+   "score": 70.7,
+   "tier": "B",
+   "angle": "Rolling out stores: each opening is a repeatable brief.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 450000,
+   "triggers": [
+    {
+     "account": "luckin",
+     "date": "2026-07-20",
+     "type": "store_rollout",
+     "title": "Passes 120 outlets and moves south into Seremban and Johor Bahru",
+     "source": "https://newswav.com/article/luckin-coffee-passes-120-outlets-heads-south-A2607_wo6G14",
+     "source_name": "Newswav",
+     "origin": "verified_seed",
+     "days_old": 143,
+     "points": 0.27
+    }
+   ],
+   "rank": 13
+  },
+  {
+   "id": "easyhome",
+   "name": "Easyhome",
+   "lane": "entrant",
+   "sector": "home",
+   "scale_band": 4,
+   "access": 0.7,
+   "services": [
+    "research",
+    "performance",
+    "activation",
+    "creative",
+    "martech"
+   ],
+   "proof": "KHIND, Fujioh and Dunlopillo: Kredence already sells home living to Malaysian families.",
+   "idea": "A Chinese home giant with one Subang Jaya flagship and plans for Johor Bahru and Penang needs a local voice. Pitch a Malaysian home-makeover content series that books showroom visits.",
+   "first_move": "Ask the flagship's marketing lead for a 30-minute intro, with a teardown of their first six months of local ads.",
+   "news_query": "Easyhome Malaysia flagship",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Home living",
+   "service_labels": [
+    "Market research & audit",
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Creative media",
+    "Marketing technology"
+   ],
+   "factors": {
+    "sector_fit": 0.9,
+    "timing": 0.173,
+    "season": 0.6,
+    "services": 1.0,
+    "proof": 1.0,
+    "access": 0.7,
+    "budget": 0.8
+   },
+   "parts": {
+    "sector_fit": 18.0,
+    "timing": 4.3,
+    "season": 6.0,
+    "services": 15.0,
+    "proof": 10.0,
+    "access": 7.0,
+    "budget": 8.0
+   },
+   "score": 68.3,
+   "tier": "B",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 450000,
+   "triggers": [
+    {
+     "account": "easyhome",
+     "date": "2026-04-26",
+     "type": "market_entry",
+     "title": "Opened its first Malaysian flagship in Subang Jaya; Johor Bahru and Penang planned",
+     "source": "https://alvinology.com/2026/04/28/easyhome-launches-first-flagship-store-in-kuala-lumpur/",
+     "source_name": "Alvinology",
+     "origin": "verified_seed",
+     "days_old": 228,
+     "points": 0.17
+    }
+   ],
+   "rank": 14
+  },
+  {
+   "id": "zus",
+   "name": "ZUS Coffee",
+   "lane": "local",
+   "sector": "fnb_fmcg",
+   "scale_band": 4,
+   "access": 0.8,
+   "services": [
+    "performance",
+    "creative",
+    "activation"
+   ],
+   "proof": "Julie's: award-winning F&B media work.",
+   "idea": "Busy opening Thailand and Indonesia. Pitch a project, not a retainer: one festive campaign that frees the in-house team for regional launches.",
+   "first_move": "Offer a scoped Raya 2027 project to the brand team.",
+   "news_query": "ZUS Coffee Malaysia",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "F&B / FMCG",
+   "service_labels": [
+    "Performance marketing",
+    "Creative media",
+    "Brand & experiential activation"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.053,
+    "season": 1.0,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.8,
+    "budget": 0.8
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 1.3,
+    "season": 10.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 8.0,
+    "budget": 8.0
+   },
+   "score": 66.3,
+   "tier": "B",
+   "angle": "Leadership is busy abroad: home-market work can move to a partner.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 450000,
+   "triggers": [
+    {
+     "account": "zus",
+     "date": "2026-01-30",
+     "type": "regional_expansion",
+     "title": "Enters Thailand, aims for 50 outlets there by end-2026",
+     "source": "https://www.thestar.com.my/business/business-news/2026/01/30/malaysia039s-zus-coffee-expands-into-thailand-eyes-50-outlets-by-2026",
+     "source_name": "The Star",
+     "origin": "verified_seed",
+     "days_old": 314,
+     "points": 0.05
+    }
+   ],
+   "rank": 15
+  },
+  {
+   "id": "joygroup",
+   "name": "Joy Group (Judydoll, Joocyee)",
+   "lane": "entrant",
+   "sector": "beauty",
+   "scale_band": 3,
+   "access": 0.6,
+   "services": [
+    "performance",
+    "activation",
+    "creative"
+   ],
+   "proof": "Sa Sa, Voir and Mimpikita: beauty and modest fashion brands Kredence already grows.",
+   "idea": "First Malaysian store for a C-beauty group run from Singapore. Pitch the store launch plus TikTok creator seeding that feeds Shopee and Watsons sales.",
+   "first_move": "Reach the Singapore SEA hub with a Malaysia launch calendar built around CNY and Raya.",
+   "news_query": "Judydoll Malaysia store",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Beauty",
+   "service_labels": [
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.242,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.6,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 6.0,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 6.0,
+    "budget": 6.0
+   },
+   "score": 66.0,
+   "tier": "B",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "joygroup",
+     "date": "2026-06-09",
+     "type": "market_entry",
+     "title": "Plans a store in Malaysia by end-2026 after its Singapore boutiques",
+     "source": "https://fortune.com/2026/06/09/chinese-beauty-brands-southeast-asia-go-global/",
+     "source_name": "Fortune",
+     "origin": "verified_seed",
+     "days_old": 184,
+     "points": 0.24
+    }
+   ],
+   "rank": 16
+  },
+  {
+   "id": "irama",
+   "name": "Irama Kuala Lumpur",
+   "lane": "local",
+   "sector": "hospitality",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "research",
+    "performance",
+    "creative",
+    "activation"
+   ],
+   "proof": "Vivatel Kuala Lumpur and Scapes Hotel Genting Highlands: hotels already in the Kredence book.",
+   "idea": "A 766-room hotel opening at Titiwangsa Sentral. Pitch direct-booking performance plus a staycation launch for local guests.",
+   "first_move": "Pitch a direct-booking launch plan to the hotel's sales and marketing director.",
+   "news_query": "Irama Kuala Lumpur hotel",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "Hospitality",
+   "service_labels": [
+    "Market research & audit",
+    "Performance marketing",
+    "Creative media",
+    "Brand & experiential activation"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.149,
+    "season": 0.7,
+    "services": 0.8,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 3.7,
+    "season": 7.0,
+    "services": 12.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 65.7,
+   "tier": "B",
+   "angle": "New in Malaysia: the agency roster is not set yet.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "irama",
+     "date": "2026-04-07",
+     "type": "market_entry",
+     "title": "766-room hotel at Titiwangsa Sentral set to open in 2026",
+     "source": "https://travmedia.com/showPRPreview/irama-kuala-lumpur-to-debut-2026-introducing-one-citys-largest-five-star-hotels-inspired-malaysian-rhythm",
+     "source_name": "TravMedia",
+     "origin": "verified_seed",
+     "days_old": 247,
+     "points": 0.15
+    }
+   ],
+   "rank": 17
+  },
+  {
+   "id": "khind",
+   "name": "KHIND",
+   "lane": "grow",
+   "sector": "home",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "performance",
+    "activation",
+    "martech"
+   ],
+   "proof": "KHIND is already a Kredence client, alongside Fujioh and Dunlopillo in home living.",
+   "idea": "Make the Rent-to-Own store a repeatable launch kit: geo-fenced lead ads around new housing estates, a booking funnel, and a store-day event template for every next RTO outlet.",
+   "first_move": "Map the next five young-family townships and price a lead-gen pilot for one of them.",
+   "news_query": "KHIND rent-to-own Malaysia",
+   "lane_label": "Grow a client",
+   "sector_label": "Home living",
+   "service_labels": [
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Marketing technology"
+   ],
+   "factors": {
+    "sector_fit": 0.9,
+    "timing": 0.23,
+    "season": 0.6,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 18.0,
+    "timing": 5.8,
+    "season": 6.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 64.8,
+   "tier": "B",
+   "angle": "Rolling out stores: each opening is a repeatable brief.",
+   "personas": [
+    "Brand Manager you already serve",
+    "Head of Marketing",
+    "Trade / Channel Marketing lead"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [
+    {
+     "account": "khind",
+     "date": "2026-07-01",
+     "type": "store_rollout",
+     "title": "Opened its first Rent-to-Own experience store in Semenyih for its 65th anniversary",
+     "source": "https://www.thevibes.com/articles/lifestyles/124550/khind-marks-65th-anniversary-with-first-rent-to-own-experience-store-in-semenyih",
+     "source_name": "The Vibes",
+     "origin": "verified_seed",
+     "days_old": 162,
+     "points": 0.23
+    }
+   ],
+   "rank": 18
+  },
+  {
+   "id": "nutox",
+   "name": "Nutox (Lifté Youth)",
+   "lane": "local",
+   "sector": "beauty",
+   "scale_band": 2,
+   "access": 1.0,
+   "services": [
+    "performance",
+    "creative",
+    "research"
+   ],
+   "proof": "Sa Sa and TIGERUS: beauty and wellness growth.",
+   "idea": "A new well-ageing sub-brand sold only at Watsons. Pitch Watsons retail-media plus creator reviews to lift sell-through.",
+   "first_move": "Send a Watsons sell-through plan with a creator shortlist.",
+   "news_query": "Nutox Lifté Youth",
+   "lane_label": "Malaysian brand on the move",
+   "sector_label": "Beauty",
+   "service_labels": [
+    "Performance marketing",
+    "Creative media",
+    "Market research & audit"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.069,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.4
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 1.7,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 4.0
+   },
+   "score": 63.7,
+   "tier": "B",
+   "angle": "New product in market: sell-through is the test.",
+   "personas": [
+    "Founder or CEO",
+    "Head of Marketing / CMO",
+    "Head of E-commerce or CRM"
+   ],
+   "fee_estimate": 120000,
+   "triggers": [
+    {
+     "account": "nutox",
+     "date": "2026-01-26",
+     "type": "launch",
+     "title": "Launched Lifté Youth, a sub-brand sold only at Watsons' 612 stores",
+     "source": "https://says.com/my/lifestyle/lifte-youth-nutox",
+     "source_name": "SAYS",
+     "origin": "verified_seed",
+     "days_old": 318,
+     "points": 0.07
+    }
+   ],
+   "rank": 19
+  },
+  {
+   "id": "sasa",
+   "name": "Sa Sa Malaysia",
+   "lane": "grow",
+   "sector": "beauty",
+   "scale_band": 3,
+   "access": 0.9,
+   "services": [
+    "performance",
+    "activation",
+    "creative"
+   ],
+   "proof": "Kredence already runs Sa Sa's online presence with offline experiential exposure.",
+   "idea": "Answer the wave of new K-beauty and C-beauty stores in KL malls with a 'Sa Sa finds it first' content series that drives store visits during the CNY and Raya beauty peak.",
+   "first_move": "Pull share-of-search for Sa Sa against the new entrants and take it to the brand team.",
+   "news_query": "Sa Sa Malaysia",
+   "lane_label": "Grow a client",
+   "sector_label": "Beauty",
+   "service_labels": [
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 1.0,
+    "timing": 0.0,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 0.9,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 20.0,
+    "timing": 0.0,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 9.0,
+    "budget": 6.0
+   },
+   "score": 63.0,
+   "tier": "B",
+   "angle": "Existing client: the Q1 festive window is the reason to call.",
+   "personas": [
+    "Brand Manager you already serve",
+    "Head of Marketing",
+    "Trade / Channel Marketing lead"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [],
+   "rank": 20
+  },
+  {
+   "id": "xpeng",
+   "name": "Xpeng Malaysia",
+   "lane": "entrant",
+   "sector": "auto",
+   "scale_band": 5,
+   "access": 0.5,
+   "services": [
+    "performance",
+    "activation",
+    "martech"
+   ],
+   "proof": "Sony and Esri: Kredence runs lead-gen and email for high-ticket, considered purchases.",
+   "idea": "With Bermaz out and ten new showrooms planned, Xpeng needs test-drive leads per showroom. Pitch dealer-level lead funnels plus launch events for the locally assembled models.",
+   "first_move": "Offer a dealer lead-gen pilot for two of the new showrooms.",
+   "news_query": "Xpeng Malaysia showroom",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Auto / EV",
+   "service_labels": [
+    "Performance marketing",
+    "Brand & experiential activation",
+    "Marketing technology"
+   ],
+   "factors": {
+    "sector_fit": 0.55,
+    "timing": 0.748,
+    "season": 0.5,
+    "services": 0.6,
+    "proof": 0.3,
+    "access": 0.5,
+    "budget": 1.0
+   },
+   "parts": {
+    "sector_fit": 11.0,
+    "timing": 18.7,
+    "season": 5.0,
+    "services": 9.0,
+    "proof": 3.0,
+    "access": 5.0,
+    "budget": 10.0
+   },
+   "score": 61.7,
+   "tier": "C",
+   "angle": "Distribution is being rebuilt: every new showroom needs leads.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 800000,
+   "triggers": [
+    {
+     "account": "xpeng",
+     "date": "2026-11-16",
+     "type": "distribution_change",
+     "title": "Bermaz Auto stops distributing Xpeng as the brand reorganises its Malaysian network",
+     "source": "https://paultan.org/2026/11/17/bermaz-auto-ceases-xpeng-distributor/",
+     "source_name": "paultan.org",
+     "origin": "verified_seed",
+     "days_old": 24,
+     "points": 0.75
+    }
+   ],
+   "rank": 21
+  },
+  {
+   "id": "haio",
+   "name": "Hai-O",
+   "lane": "grow",
+   "sector": "health",
+   "scale_band": 3,
+   "access": 1.0,
+   "services": [
+    "research",
+    "performance",
+    "creative"
+   ],
+   "proof": "Hai-O is already a Kredence client; TIGERUS and AiPharma show the wellness bench.",
+   "idea": "A Raya and CNY wellness-gifting push for younger buyers, built on a quick audience study first so the creative talks to a new generation.",
+   "first_move": "Offer a two-week market audit as a paid starter project.",
+   "news_query": "Hai-O Enterprise",
+   "lane_label": "Grow a client",
+   "sector_label": "Health & wellness",
+   "service_labels": [
+    "Market research & audit",
+    "Performance marketing",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.0,
+    "season": 0.8,
+    "services": 0.6,
+    "proof": 1.0,
+    "access": 1.0,
+    "budget": 0.6
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 0.0,
+    "season": 8.0,
+    "services": 9.0,
+    "proof": 10.0,
+    "access": 10.0,
+    "budget": 6.0
+   },
+   "score": 60.0,
+   "tier": "C",
+   "angle": "Existing client: the Q1 festive window is the reason to call.",
+   "personas": [
+    "Brand Manager you already serve",
+    "Head of Marketing",
+    "Trade / Channel Marketing lead"
+   ],
+   "fee_estimate": 240000,
+   "triggers": [],
+   "rank": 22
+  },
+  {
+   "id": "miniso",
+   "name": "MINISO Malaysia",
+   "lane": "entrant",
+   "sector": "retail",
+   "scale_band": 4,
+   "access": 0.6,
+   "services": [
+    "activation",
+    "performance",
+    "creative"
+   ],
+   "proof": "Sa Sa and Scholastic: retail and IP-led events (Scholastic was a MARKies events finalist).",
+   "idea": "MINISO LAND opened at Sunway Pyramid with more planned. Pitch IP-driven event weekends and creator hauls for each new IP drop.",
+   "first_move": "Pitch a quarterly IP-event calendar to the Malaysian team.",
+   "news_query": "MINISO LAND Malaysia",
+   "lane_label": "New to Malaysia",
+   "sector_label": "Retail",
+   "service_labels": [
+    "Brand & experiential activation",
+    "Performance marketing",
+    "Creative media"
+   ],
+   "factors": {
+    "sector_fit": 0.85,
+    "timing": 0.091,
+    "season": 0.9,
+    "services": 0.6,
+    "proof": 0.6,
+    "access": 0.6,
+    "budget": 0.8
+   },
+   "parts": {
+    "sector_fit": 17.0,
+    "timing": 2.3,
+    "season": 9.0,
+    "services": 9.0,
+    "proof": 6.0,
+    "access": 6.0,
+    "budget": 8.0
+   },
+   "score": 57.3,
+   "tier": "C",
+   "angle": "Rolling out stores: each opening is a repeatable brief.",
+   "personas": [
+    "Country Manager or franchise owner",
+    "Head of Marketing, Malaysia",
+    "Regional Brand Director (SEA hub)"
+   ],
+   "fee_estimate": 450000,
+   "triggers": [
+    {
+     "account": "miniso",
+     "date": "2026-03-03",
+     "type": "store_rollout",
+     "title": "Opened Malaysia's first MINISO LAND at Sunway Pyramid; more openings planned",
+     "source": "https://www.aap.com.au/aapreleases/cision20260303ae00144",
+     "source_name": "AAP / Cision",
+     "origin": "verified_seed",
+     "days_old": 282,
+     "points": 0.09
+    }
+   ],
+   "rank": 23
+  }
+ ]
+}
